@@ -291,11 +291,11 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   llms/amazon-deepracer-llms-provenance.yml:
-    method: unknown
-    evidence: no authorship recorded
+    method: searched
+    evidence: 'derive-llms-provenance.py: harvested'
   llms/amazon-deepracer-llms.txt:
-    method: unknown
-    evidence: no authorship recorded
+    method: searched
+    evidence: 'derive-llms-provenance.py: harvested'
   mcp/amazon-deepracer-mcp.yml:
     method: derived
     evidence: declared in the artifact
